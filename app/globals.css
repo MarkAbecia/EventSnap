@@ -1,0 +1,52 @@
+:root{--bg:#fff;--fg:#121014;--purple:#6d28d9;--tint:#f4f1fa;--line:#e8e5ee;--muted:#68636f;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);-webkit-font-smoothing:antialiased;color:var(--fg);font:15px/1.45 -apple-system,'Segoe UI',Roboto,sans-serif}
+main{max-width:470px;margin:auto;min-height:100vh;border-inline:1px solid var(--line);padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+h1,h2,.brand{font-family:var(--serif),Georgia,serif;font-weight:400;overflow-wrap:anywhere}
+a{color:var(--fg)}
+button,input,.btn{font:inherit;color:var(--fg);background:none;border:0;cursor:pointer}
+:focus-visible,.btn:focus-within,.fab:focus-within{outline:2px solid var(--purple);outline-offset:2px}
+input[type=text],input[type=password]{width:100%;background:var(--tint);border:1px solid var(--line);border-radius:8px;padding:12px;cursor:text}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.btn{display:inline-block;background:var(--purple);border-radius:8px;color:#fff;border-radius:10px;padding:11px 18px;font-weight:600;text-align:center}
+.btn.quiet{background:var(--fg)}
+.bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{font-size:24px}
+.pad{padding:14px;display:grid;gap:10px}
+.muted{color:var(--muted);font-size:13px}
+.cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--tint)}
+.title{margin:0;font-size:32px;line-height:1.1}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line)}
+.tabs button{padding:11px;color:var(--muted);border-bottom:2px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--fg);border-color:var(--purple)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{padding:0;aspect-ratio:1;overflow:hidden;background:var(--tint)}
+.media{position:relative;display:block;width:100%;padding:0;aspect-ratio:4/5;background:var(--tint)}
+.tile img,.media img{width:100%;height:100%;object-fit:cover}
+.play{color:#fff;position:absolute;right:12px;bottom:12px;background:#000b;border-radius:99px;padding:6px 12px;font-size:12px}
+.who{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.avatar{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid var(--purple);font-weight:600;font-size:13px}
+.reacts{display:flex;gap:6px;padding:10px 10px 18px}
+.reacts button{padding:5px 10px;border-radius:99px;font-size:17px}
+.reacts button[aria-pressed=true]{background:var(--tint);box-shadow:inset 0 0 0 1.5px var(--purple)}
+.reacts small{margin-left:4px;font-size:13px}
+.fab{color:#fff;box-shadow:0 8px 24px #6d28d959;position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:var(--purple);border-radius:99px;padding:14px 24px;font-weight:600;white-space:nowrap;cursor:pointer;z-index:2}
+dialog{padding:0;background:#121014;color:#fff;border:1px solid var(--line);border-radius:12px;max-width:95vw}
+dialog img,dialog video{display:block;max-width:100%;max-height:80vh}
+dialog button{color:#fff;width:100%;padding:12px}
+dialog::backdrop{background:#000e}
+.card{border-bottom:1px solid var(--line);padding-bottom:14px}
+.qr{width:160px;border-radius:8px}
+.brand{color:var(--purple)}
+.hero{position:relative}
+.hero .cover{aspect-ratio:4/5;max-height:62vh}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 45%,#ffffffb3 70%,#fff 94%)}
+.hero .title{position:absolute;z-index:1;left:16px;right:16px;bottom:4px;font-size:42px}
+.brand{display:flex;align-items:center;gap:8px;min-width:0}
+textarea{width:100%;font:inherit;color:var(--fg);background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:12px;resize:vertical}
+.composer{background:var(--bg);color:var(--fg);width:min(420px,95vw)}
+.composer span{overflow-wrap:anywhere}
+.composer button{color:var(--fg);width:100%}
+.composer .btn{color:#fff}
+.caption{margin:-8px 14px 20px;overflow-wrap:anywhere;white-space:pre-line}
+.fab:has(input:disabled){opacity:.5;cursor:not-allowed}
